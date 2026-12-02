@@ -1,3 +1,24 @@
+## [6.7.0-beta.1](https://github.com/theotime2005/bnote-settings/compare/v6.6.0...v6.7.0-beta.1) (2026-12-02)
+
+### 🚀 New features
+
+* Use self hosted for action running ([#787](https://github.com/theotime2005/bnote-settings/issues/787)) ([ee34abc](https://github.com/theotime2005/bnote-settings/commit/ee34abc1f56868f05a853c0f267664e6057053ef))
+
+### 🔖 Version bump
+
+* **deps-dev:** bump @vue/test-utils from 2.4.11 to 2.5.1 ([#775](https://github.com/theotime2005/bnote-settings/issues/775)) ([77d91ac](https://github.com/theotime2005/bnote-settings/commit/77d91acd99aa07a69065926a4c17532213728108))
+* **deps-dev:** bump eslint from 10.5.0 to 10.14.0 ([#772](https://github.com/theotime2005/bnote-settings/issues/772)) ([ca0f5f8](https://github.com/theotime2005/bnote-settings/commit/ca0f5f865ca0d2feeb16b0a3bec670319ed597ad))
+* **deps-dev:** bump eslint-plugin-vue from 10.11.1 to 10.12.0 ([#773](https://github.com/theotime2005/bnote-settings/issues/773)) ([d8b7152](https://github.com/theotime2005/bnote-settings/commit/d8b7152034c826cd662da4cff53158262335e284))
+* **deps-dev:** bump eslint-plugin-yml from 3.9.0 to 3.10.0 ([#780](https://github.com/theotime2005/bnote-settings/issues/780)) ([937c6b5](https://github.com/theotime2005/bnote-settings/commit/937c6b55c3994b1d9b6ad47116cef1011947afb5))
+* **deps-dev:** bump yargs from 18.1.0 to 18.2.0 ([#778](https://github.com/theotime2005/bnote-settings/issues/778)) ([87bea10](https://github.com/theotime2005/bnote-settings/commit/87bea104bbb7ce7a8682c9b60038b996a9e3428f))
+* **deps:** bump @vercel/flags-core from 1.10.0 to 1.11.0 ([#774](https://github.com/theotime2005/bnote-settings/issues/774)) ([83c7202](https://github.com/theotime2005/bnote-settings/commit/83c72027d65a9f3b822d1b0aeae4e08029cdccbd))
+* **deps:** bump marked from 18.0.14 to 18.1.3 ([#779](https://github.com/theotime2005/bnote-settings/issues/779)) ([9ae2c10](https://github.com/theotime2005/bnote-settings/commit/9ae2c1007f52dec8156d1900e508a35423c788b4))
+* **deps:** bump marked from 18.1.3 to 18.2.0 ([#782](https://github.com/theotime2005/bnote-settings/issues/782)) ([2462d7f](https://github.com/theotime2005/bnote-settings/commit/2462d7fe69efd95866fd753349ddb39d493ea6de))
+* **deps:** bump node-forge from 1.4.2 to 1.4.3 ([#776](https://github.com/theotime2005/bnote-settings/issues/776)) ([2d0ff4c](https://github.com/theotime2005/bnote-settings/commit/2d0ff4cd1d71309368e86cc375b5b391a0548d7d))
+* **deps:** bump nodemailer from 10.1.4 to 10.4.0 ([#777](https://github.com/theotime2005/bnote-settings/issues/777)) ([4b0dee5](https://github.com/theotime2005/bnote-settings/commit/4b0dee5059a410a33a03c6bf94eef43a91bed7af))
+* **deps:** bump vue-i18n from 11.4.16 to 11.4.18 ([#781](https://github.com/theotime2005/bnote-settings/issues/781)) ([4cf87f5](https://github.com/theotime2005/bnote-settings/commit/4cf87f56588faa9d011eb616978ee4632a6cb984))
+* Update .nvmrc to Node.js 26.13.1 ([#786](https://github.com/theotime2005/bnote-settings/issues/786)) ([3518460](https://github.com/theotime2005/bnote-settings/commit/35184609560caf56eea2e654d583cb12f211c4fb))
+
 ## [6.6.0](https://github.com/theotime2005/bnote-settings/compare/v6.5.0...v6.6.0) (2026-11-06)
 
 ### 🚀 New features
