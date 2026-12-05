@@ -53,7 +53,7 @@
     "@pinia/testing": "^2.0.1",
     "@unhead/vue": "^3.3.2",
     "@vitalets/google-translate-api": "^9.2.1",
-    "@vitejs/plugin-vue": "^6.0.10",
+    "@vitejs/plugin-vue": "^6.1.0",
     "@vue/eslint-config-prettier": "^10.2.0",
     "@vue/test-utils": "^2.6.0",
     "eslint": "^10.14.0",
