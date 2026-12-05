@@ -1,3 +1,26 @@
+## [6.7.0-beta.2](https://github.com/theotime2005/bnote-settings/compare/v6.7.0-beta.1...v6.7.0-beta.2) (2026-12-05)
+
+### 🚀 New features
+
+* Merge automatically dependabot pull requests ([#803](https://github.com/theotime2005/bnote-settings/issues/803)) ([88709ee](https://github.com/theotime2005/bnote-settings/commit/88709ee4c28392a4bb6a98e90ad4d47133dd613c))
+
+### 🔖 Version bump
+
+* **deps-dev:** bump @vitejs/plugin-vue from 6.0.10 to 6.1.0 ([#797](https://github.com/theotime2005/bnote-settings/issues/797)) ([30c1ad2](https://github.com/theotime2005/bnote-settings/commit/30c1ad2898e151d1c4a9b8f91a65f15b76debe7e))
+* **deps-dev:** bump @vue/test-utils from 2.5.1 to 2.6.0 ([#798](https://github.com/theotime2005/bnote-settings/issues/798)) ([4f6c609](https://github.com/theotime2005/bnote-settings/commit/4f6c60933e5f569326d7f2457c6c55c90ff47284))
+* **deps-dev:** bump eslint-plugin-vue from 10.12.0 to 10.13.0 ([#794](https://github.com/theotime2005/bnote-settings/issues/794)) ([fab72a1](https://github.com/theotime2005/bnote-settings/commit/fab72a16cf8b6f0ad3bf4eb50cb22ea1d3e61059))
+* **deps-dev:** bump eslint-plugin-yml from 3.10.0 to 3.10.1 ([#793](https://github.com/theotime2005/bnote-settings/issues/793)) ([ff0b095](https://github.com/theotime2005/bnote-settings/commit/ff0b09528061b3021799246643ef2e1265fbcc4a))
+* **deps-dev:** bump vue-router from 5.4.0 to 5.5.3 ([#795](https://github.com/theotime2005/bnote-settings/issues/795)) ([75d4ce2](https://github.com/theotime2005/bnote-settings/commit/75d4ce2b9cdc57c074ce846eb9d382f19c2c54a7))
+* **deps:** bump @intlify/shared, @intlify/core, @intlify/message-compiler, vue-i18n and @intlify/core-base ([#802](https://github.com/theotime2005/bnote-settings/issues/802)) ([7695088](https://github.com/theotime2005/bnote-settings/commit/7695088774c2e000db2d5dd51284da8950ee7777))
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#790](https://github.com/theotime2005/bnote-settings/issues/790)) ([8109754](https://github.com/theotime2005/bnote-settings/commit/810975446c7c620c8a0af2205ac3e2d4e872af43))
+* **deps:** bump node-forge from 1.4.3 to 1.4.4 ([#789](https://github.com/theotime2005/bnote-settings/issues/789)) ([59fd1fd](https://github.com/theotime2005/bnote-settings/commit/59fd1fdd8880dbc78add3a9cfbc3ea22006d4b0c))
+* **deps:** bump terser from 5.51.2 to 5.51.4 ([#791](https://github.com/theotime2005/bnote-settings/issues/791)) ([042977e](https://github.com/theotime2005/bnote-settings/commit/042977e993c7bd98c6eb29a43a2839665691f48b))
+* **deps:** bump ws from 8.22.0 to 8.23.1 ([#788](https://github.com/theotime2005/bnote-settings/issues/788)) ([2b0872f](https://github.com/theotime2005/bnote-settings/commit/2b0872fcf50bafa6362ad4be3e04d8a9467830e0))
+
+### 🛠️ Tech
+
+* Add docker check to dependabot ([#792](https://github.com/theotime2005/bnote-settings/issues/792)) ([02bb612](https://github.com/theotime2005/bnote-settings/commit/02bb612a5eae335a6498ac44f6b6cad664f3537b))
+
 ## [6.7.0-beta.1](https://github.com/theotime2005/bnote-settings/compare/v6.6.0...v6.7.0-beta.1) (2026-12-02)
 
 ### 🚀 New features
