@@ -16,7 +16,7 @@
     "prepare": "husky",
     "add-new-setting": "node ./scripts/add-new-setting.js",
     "translate": "node scripts/update-translations.js",
-    "db:new-migration": "knex --knexfile ./server/db/knexfile.js  migrate:make --stub $PWD/db/template.js $migrationname",
+    "db:new-migration": "knex --knexfile ./server/db/knexfile.js  migrate:make --stub $PWD/server/db/migration-template.js $migrationname",
     "db:create": "node --env-file-if-exists=.env ./server/db/create-database.js",
     "db:delete": "node --env-file-if-exists=.env ./server/db/drop-database.js",
     "db:empty": "node --env-file-if-exists=.env ./server/db/empty-database.js",
