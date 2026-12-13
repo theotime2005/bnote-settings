@@ -8,7 +8,7 @@ const SETTINGS_TYPE = ["text", "number", "checkbox", "menu"];
 async function up(knex) {
   await knex.schema.createTable(TABLE_NAME, (table) => {
     table.increments("id").primary().comment("Unic identifier for the setting");
-    table.integer("sectionId").unsigned().notNullable().references("id").inTable("sections").onDelete("CASCADE").comment("Foreign key referencing the section this setting belongs to");
+    table.string("section").notNullable().references("name").inTable("sections").comment("The section to which the setting belongs");
     table.string("key").notNullable().comment("Unic identifier for the setting");
     table.enu("type", SETTINGS_TYPE).notNullable().comment("The setting type to display it in the UI");
     table.string("values").comment("The possible values for the setting, stored as a comma-separated string");
