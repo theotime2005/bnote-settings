@@ -9,7 +9,7 @@ export default defineConfig({
       await defineVitestProject({
         test: {
           name: "unit",
-          environment: "jsdom",
+          environment: "happy-dom",
 
           include: [
             "tests/unit/**/*.test.js",
